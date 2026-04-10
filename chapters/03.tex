@@ -1,0 +1,933 @@
+\chapter{Insights from Intensional Mood}
+\label{ch3:theories_of_im}
+
+Most work on mood has focused on explaining either intensional mood or polarity mood, but few works have attempted to provide an analysis of both.
+As a consequence, the majority of accounts present in the literature are not well suited to explain mood selection in both of these environments.
+This chapter reviews some of the most influential analyses of intensional mood, in order to determine whether they could be extended to account for polarity mood.
+The intention is not to provide an in-depth overview of all theories of mood,\footnote{There are many book-length overviews on this topic, for example, \citet{zamorano2001,quer2017, portner2018}, among others; for an overview on the topic from a Romance perspective see \citet{mutet2022manuel} and \citet{lindschouw2017}} but to point to major ideas of interest that could be used to account for polarity mood as well.
+
+The chapter starts with an overview of the main syntactic (\sectref{ch3:sec:syntactic_theories}) and semantic (\sectref{ch3:sec:semantic_theories}) theories of intensional mood, and concludes with a discussion of key observations and how they could be deployed when building a new theory of mood.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%           Syntactic Theories                  %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Syntactic theories}
+\label{ch3:sec:syntactic_theories}
+
+Although the vast majority of the recent literature devoted to explaining intensional mood takes a semantic approach, there are some works that explore the possibility of analyzing mood selection in syntactic terms.
+The proposals can be divided into two groups: those that use the notion of \textbf{subordination}, and those that explore the parallelism with \textbf{case marking} at the nominal level.
+
+\subsection{Subordination marker}
+\label{ch3:subsec:subordination_marker}
+	
+Traditionally, the subjunctive mood was considered a subordination marker, whereas the indicative mood was associated with parataxis \citep{bedoya}.
+Although this characterization has proven to be too coarse-grained and is obsolete nowadays, at least for present-day Spanish,\footnote{This is not the case in other languages.
+For example, in German \textit{Konjunktiv I} is still analyzed by some authors as a pure marker of subordination that has lost its modal meaning (\citeauthor{fabregas2014} \citeyear{fabregas2014}: 59; \citeauthor{thieroff2010} \citeyear{thieroff2010}: 139--140). Similarly, in several Old Germanic languages (e.g., Old High German) it has been argued that mood had predominantly syntactic functions and only later started gaining more transparent semantico-pragmatic functions (see \citealt{coniglio2020} for an in-depth discussion). See also \citet{giorgi2009} for a similar proposal for Italian.} several accounts still maintain that there might be some core of truth to this generalization.
+	
+For example, some authors have argued that the key difference is not between subordination vs. non-subordination but between the type of subordination: complement vs. adjunct subordination \citep{torrego1992, san2007}.
+
+\citet{kempchinsky2009} explains that in \citet{torrego1992} it is suggested that dependent clauses appear in the subjunctive mood in Spanish, see \eqref{ch3-ex-complement-analysis}. 
+Those complement clauses that appear with the indicative are adjunct-like rather than complement subordinated clauses (either because they are in an appositive relation or have been dislocated), see \eqref{ch3-ex-parataxis-analysis}. 
+
+
+	\ea \label{ch3-ex-complement-analysis}V [$_\textsc{complement}$ that ... V$_{sbjv}$ ] \z
+	\ea \label{ch3-ex-parataxis-analysis} V [pro$_i$ ][$_\textsc{adjunct}$ that ... V$_{ind}$ ] \z
+
+As evidence for this, they use the availability of Main Clause Phenomena (e.g., `as for'-Topicalization) in indicative complements but not in subjunctive complements: 
+
+
+	\ea \citep[105]{torrego2018}
+		\ea []{ Aristóteles creía que, \textit{en cuanto a la tragedia}, debía haber tres unidades.\\
+				`Aristotle thought that, \textit{as far as Tragedy was concerned}, there	should.\textsc{ind} be three units.'}
+		\ex [*]{ Aristóteles quería que, \textit{en cuanto a la tragedia}, hubiera tres unidades.\\
+				`Aristotle wanted that, \textit{as far as Tragedy was concerned}, there	should.\textsc{sbjv} be three units.'}
+		\z
+	\z
+
+The analysis in a nutshell states that predicates that allow for Main Clause Phenomena (MCP) take adjunct-like subordinated clauses which should have the verb in the indicative; predicates that disallow MCP take complement subordinated clauses and should have the subjunctive morphology.
+
+Following \citet{hooper1973}'s generalization that MCP operations are available with doxastic (non-)factives (Classes B and E) and speech act predicates (Class A), but not with non-asserted and non-presupposed verbs (Class C) and emotive-factives (Class D), the prediction is that the first set of predicates but not the latter will select the indicative.
+This prediction seems, at least superficially, to be supported by the data:
+
+
+\begin{table}
+	\begin{tabularx}{\textwidth}{l@{~~}Q@{}lll}
+		\lsptoprule
+		 \textbf{Predicate Type} & \textbf{Example} & \textbf{MCP}&
+		\textbf{Prd. Mood} 
+		& \textbf{Sp. Mood}  \\
+		\midrule
+		speech act (A)	& {\textit{decir}\newline `say'} & yes & ind & ind \\
+		doxastic non-factive (B)	&  {\textit{pensar}\newline `think'} & yes & ind & ind \\
+		{non-asserted/\newline non-presupposed (C)}	&  {\textit{negar}\newline `deny'}& no & sbjv & sbjv \\
+		emotive factives (D)	& {\textit{lamentar}\newline `regret'} & no & sbjv & sbjv \\
+		doxastic semi-factives (E)	& {\textit{saber} \newline`know'} & yes & ind & ind \\
+		\lspbottomrule
+	\end{tabularx}
+	\caption[Main Clause Phenomena vs. Mood selection]{Predicates that allow MCP \citep{hooper1973} and the predictions (prd.) by \citet{torrego1992} regarding mood in Spanish (Sp.).}
+\end{table}
+
+There are, however, a few potential problems with this analysis.
+Firstly, the correlation between having the indicative and the structure in (\ref{ch3-ex-parataxis-analysis}) -- V[pro][Ad\-junct Clause] -- is not supported by the empirical data, nor is it theoretically motivated.
+In present-day Spanish, there is a construction with the adverb \textit{ya} (`already') that is used for emphasis and which allows the \textit{pro} element in structure (\ref{ch3-ex-parataxis-analysis}) to be overtly pronounced.
+That is, structures with \textit{ya} and the pronoun \textit{lo} have unambiguously the structure in (\ref{ch3-ex-parataxis-analysis}).
+Nonetheless, examples in (\ref{ch3-ex-lo}) show that this construction can take both the indicative or the subjunctive, depending on the matrix predicate.
+
+
+	\ea  \label{ch3-ex-lo}
+		\ea
+			\gll Ya \textbf{lo} creo que va a venir.\\
+				 \textsc{prt} it believe that go.\textsc{prs.ind} to come\\
+			\glt `I believe it, that he/she/it is going to come ($\approx$ It's bound to come).'
+		\ex 
+			\gll Ya \textbf{lo} lamento que vaya a venir.\\
+				\textsc{prt} it regret that go.\textsc{prs.sbjv} to come\\
+			\glt `I regret it,  that he/she/it is going to come.'
+		\z
+	\z
+
+Secondly, its has been observed in the literature that not all MCPs (topicalization, dislocation, VP-preposing, speech act adverbs, V2, etc.) pattern the same across predicate types (see \citealt{djarv2019,hooper1973}, among others, for a more detailed argumentation of the behavior of different MCPs).
+For example, while epistemic predicates have been argued to allow for VP-preposing, some have argued that these predicates do not allow topicalization, as in (\ref{ch3-ex-doxastic-factives}).\footnote{There is a lot of intra-speaker variability for these judgments. Some native speakers (p.c.) do not notice a contrast between these examples. Similar problems are also discussed later in this chapter. Note, moreover, that there is also cross-linguistic variability in this respect as the judgments in Spanish and English differ.}
+
+
+	\ea \label{ch3-ex-doxastic-factives} 
+		\ea \textbf{Topicalization, epistemic:}\\
+			*Mary \textbf{realizes} that [this book], John read.\\
+			\citep[395 and references cited therein]{djarv2019}\\  
+		\ex \textbf{VP-preposing, epistemic:}\\
+			Mary plans for John to marry her, and I \textbf{know} that [marry her] he will.\\
+			\citep[4 and references cited therein]{caplan2019usage}
+		\z
+	\z
+
+Thus, it is unclear under their account which is the relevant MCP, if any, that correlates with mood morphology.
+\citet{meinunger2017}, \citet{truckenbrodt2019} and \citet{gartner2020varieties} have explored the possibility that the relevant phenomenon might be V2.
+These works argue that there is a strong parallelism between the verbs that ban embedded V2 in Germanic (volition, causative, directives, weak epistemic, emotive-factives, and non-assertive), and those that block the indicative in Romance, see (\ref{ch3-ex-V2-match}).
+
+
+	\ea \label{ch3-ex-V2-match}
+		\ea German (no V2): \citep[392]{truckenbrodt2019}\\
+			\gll Es ist möglich, dass Lisa da ist/sei / Lisa *ist/*sei da.\\
+				 it is possible that Lisa there be.\textsc{prs.ind}/\textsc{prs.konj} / Lisa be.\textsc{prs.ind}/\textsc{prs.konj} there\\
+			\glt `It is possible that Lisa is there.' 
+		\ex Spanish (no indicative)\\
+			\gll Es posible que Lisa [esté/ *está] allí.\\
+				 is possible that Lisa be.\textsc{prs.sbjv} be.\textsc{prs.ind} there\\
+			\glt `It is possible that Lisa is there.'
+		\z
+	\z
+ However, these two phenomena have overlapping but not perfectly matching distributions.
+ Negated predicates, for instance, disallow V2 in German but can take indicative complements in Spanish, see (\ref{ch3-ex-V2-mismatch}).
+ 
+
+ 	\ea \label{ch3-ex-V2-mismatch}
+ 		\ea  German (no V2): \citep[295]{truckenbrodt2006}\\
+ 			\gll *Hans glaubt nicht, Peter \textbf{geht} nach Hause.\\ % fixme
+ 				  Han thinks not Peter goes to home.\\
+ 			\glt `Hans doesn't think that Peter is going home.'
+ 		\ex Spanish (both the indicative and the subjunctive)\\
+ 			\gll Hans no creía que Peter se [estuviese/ estaba] yendo a casa.\\
+ 				 Hans not believed that Peter \textsc{clt} be.\textsc{pst.sbjv} be.\textsc{pst.ind} going to home\\
+ 			\glt `Hans didn't think that Peter was going home.'
+ 		\z
+ 	\z
+ 
+Finally, the picture is also complicated by the fact that there is substantial intra-speaker and cross-linguistic variability regarding MCP \citep{djarv2019, bianchi2010, camacho2013}.
+For instance, emotive-factive predicates that usually block topicalization have been claimed to be grammatical in certain contexts: 12 out of 15 speakers reported sentence (\ref{ch3-ex-topicalization}) to be acceptable \parencite{bianchi2010}.
+
+	\ea \label{ch3-ex-topicalization} ? I am glad that this unrewarding job, she has finally decided to give up. \z
+
+In conclusion, the proposal has both theoretical and empirical problems.
+Despite these, it will be shown later in the book that a weaker version of this idea might hold true, and that combined with a theory of competing grammars, it could prove fruitful in explaining some of the observed tendencies.
+
+
+	\subsection{Case marker}
+	\label{ch3:subsec:case_marker}
+	
+Research of the last 40 years in the generative tradition has revealed that there are strong parallelisms between the internal architecture at the clausal and nominal domains \citep{szabolcsi1983,abney1987,ritter1991,travis1992,hiraiwa2005dimensions,barrie2021defense}.
+Although the exact characterization of the parallelisms is still widely discussed,\footnote{There seems to be disagreement regarding whether the CP corresponds to the DP or KP layer. Some authors have argued that the DP is the equivalent of the CP layer, and NumP is the equivalent of TP (CP>DP; TP>NumP) \citep{hiraiwa2005dimensions}; others have argued that the KP is the equivalent of CP and the DP is the equivalent of the TP layer (CP>KP; TP>DP) \citep{barrie2021defense}.} many authors have proposed that the Kase Phrase, Determiner Phrase and Nominal Phrase are the equivalent of the Complementizer Phrase, the Tense Phrase and the Verbal Phrase, respectively, see (\ref{clausal})-(\ref{nominal}).
+
+\begin{multicols}{2}
+	\begin{exe}
+		\ex \label{clausal}Clausal domain\\
+		\Tree[.{CP} 
+		[.\phantom{} ]
+		[.{TP}
+		[.\phantom{}  ]
+		[.\textit{vP} 
+		[.\phantom{}  ]
+		[.{VP} ]
+		]
+		]
+		]
+	\end{exe} 
+	\columnbreak
+	\begin{exe}
+		\ex \label{nominal}Nominal domain\\
+		\Tree[.{KP} 
+		[.\phantom{}  ]
+		[.{DP}
+		[.\phantom{}  ]
+		[.\textit{nP} 
+		[.\phantom{}  ]
+		[.{NP} ]
+		]
+		]
+		]
+	\end{exe}
+\end{multicols}
+
+Building on this line of work, another idea that has been mentioned in the literature for the characterization of mood is that the subjunctive morphology might be the clausal counterpart of genitive/partitive case at the nominal level \parencite{uriagereka1988, kagan2012}. 
+
+
+Although, to the best of my knowledge, there is not a full-fledged syntactic analysis aiming to formalize this idea, the parallelism between the two phenomena has been observed at least since  \citet{dahl1971}'s paper \textit{The Genitive and the Subjunctive in Russian} where it was observed that contexts which can assign genitive case to their nominal complement tend to select the subjunctive mood. In particular, there are two contexts in which there is a strong parallelism.
+
+
+\textbf{(I)} After intensional predicates like \textit{ask for}: these predicates can assign genitive case to their complement in languages like Russian, see (\ref{ch3-ex-intensional-genitive}) (a phenomenon known as Intensional Genitive), and the subjunctive mood to their clausal complement in languages like Spanish, see (\ref{ch3-ex-intensional-subjunctive}) (a phenomenon termed Intensional Subjunctive). 
+
+
+	\ea 
+		\ea {\label{ch3-ex-intensional-genitive}\textbf{Intensional Genitive:} \citep[135]{dahl1971}\\
+			\gll On prosit  pro\v{s}\v{c}enija.\\
+				He asks pardon.\textsc{gen}\\}\jambox*{(Russian)}
+			\glt`He asks for pardon.'
+		\ex {\label{ch3-ex-intensional-subjunctive}\textbf{Intensional Subjunctive:} \\
+			\gll Él pide que le perdonen. \\
+				 He asks that him forgive.\textsc{prs.sbjv}\\}\jambox*{(Spanish)}
+			\glt `He asks to be pardoned.'
+		\z
+	\z
+
+A list of some of the predicates that have been mentioned in the literature to trigger both Intensional Subjunctive and Intensional Genitive is displayed below \citep{kagan2012, dahl1971}:
+
+
+\begin{itemize}
+	\item volition verbs: want (\textit{xotet’}, \textit{querer}), wish (\textit{želat’}, \textit{desear}).
+	\item emotive-factive: be afraid of (\textit{bojat’sja}, \textit{temer}).
+	\item directive verbs: demand (\textit{trebovat'}, \textit{demandar}), ask for (\textit{prosit'}, \textit{pedir}).
+	\item causative verbs: achieve (\textit{dobivat'sja}, \textit{conseguir}).
+\end{itemize}
+
+\textbf{(II)} After negation: in the Slavic and Baltic languages, a phenomenon known as Genitive of Negation triggers the use of genitive in a non-oblique internal argument of a verb, which in the affirmative is assigned accusative case, see (\ref{ch3-ex-Genitive-Negation}).
+This phenomenon, although optional in Russian, has been grammaticalized in several languages such as Lithuanian, where the use of genitive is obligatory in these contexts \citep{kagan2012, ambrazas1997}.
+Similarly, in the Romance languages the phenomenon known as Polarity Subjunctive triggers the subjunctive mood after a predicate that in affirmative clauses requires the indicative, see (\ref{ch3-ex-Subjunctive-Negation}):
+
+	\ea \label{ch3-ex-Genitive-Negation}\textbf{Genitive of Negation}:
+		\ea  {
+			\gll Ja ne vižu dna. \\
+				I not see day.\textsc{gen}\\}\jambox*{(Russian)}
+			\glt `I can't see the bottom.'\\
+		\citep{bailyn1997}
+		\ex  {
+			\gll Než\`{i}no ties\~{o}s.\\
+				not.know truth.\textsc{gen}\\}\jambox*{(Lithuanian)} 
+			\glt `He doesn't know the truth.'\\
+		\citep[503]{ambrazas1997}
+		\z
+	\z
+	\ea {\label{ch3-ex-Subjunctive-Negation}\textbf{Polarity Subjunctive}\\
+		\gll No veo que haya un fondo.\\
+			not see that there.be.\textsc{prs.sbjv} a bottom\\}\jambox*{(Spanish)}
+		\glt `I don't see that there is a bottom.'
+	\z 
+	
+There are, however, a few differences which are worth mentioning. 
+First, the adverbs \textit{possible}, \textit{maybe}, etc. trigger mood alternations in Romance but do not license Genitive of Negation in Russian (p.c. Irina Burukina).
+
+
+	\ea 
+		\gll Mara \textbf{quizás} [venga/ viene] mañana.\\
+			Mara maybe come.\textsc{prs.sbjv} come.\textsc{prs.ind} tomorrow\\
+		\glt `Mara maybe comes tomorrow.'
+	\z
+
+Second, as pointed out by \citet{kagan2012}, counterfactual conditionals license the subjunctive mood in Spanish but not genitive:
+
+	\ea 
+		\ea 
+			\gll Esli by Dima sotvoril \v{c}udo/*\v{c}uda, Ma\v{s}a byla by rada.\\
+				if \textsc{sbjv} Dima created miracle.\textsc{acc}/\textsc{gen} Masha was \textsc{sbjv} glad.\\
+			\glt `if Dima worked a wonder, Masha would be glad.' \citep[115]{kagan2012}
+		\ex 
+			\gll Si tuviese sueño, estaría bostezando.\\
+				if have.\textsc{pst.sbjv} sleep, be.\textsc{cond} yawning\\
+			\glt `'If I/he/she were sleepy, I/he/she would be yawning.'
+		\z
+	\z
+
+Lastly, while in Romance languages there is a tendency for Polarity Subjunctive to be optional and Intensional Subjunctive to be compulsory, the pattern in which Genitive of Negation is optional and Intensional Genitive is obligatory seems to be absent, at least in the Slavic and Baltic languages, where all other combinatorial patterns exist, see \tabref{ch3-tb-variation}. 
+
+\begin{table}
+	\begin{tabularx}{\textwidth}{llQQ}
+		\lsptoprule
+		\textbf{Pattern} 			   	& \textbf{Language} 	&  {\textbf{Polarity}\newline\textbf{subjunctive}}  	&   {\textbf{Intensional}\newline\textbf{subjunctive}}\\ \midrule
+		\multirow{4}{*}{\textsc{Op-Ob}}	& Spanish 				& Optional 							& Obligatory\\
+										& French 				& Optional 							& Obligatory\\
+										& Italian 				& Optional 							& Obligatory\\
+										& Portuguese			& Optional 							& Obligatory\\\midrule
+		\textbf{Pattern}				&\textbf{Language} 		&  {\textbf{Genitive of }\newline\textbf{negation}}  	&  {\textbf{Intensional}\newline\textbf{genitive}} \\ \midrule
+		\multirow{2}{*}{\textsc{Ob-Ob}}	& Old Church Slavonic 	& Obligatory 						& Obligatory\\ 
+										& Lithuanian 			& Obligatory						& Obligatory\\ \midrule
+		\multirow{5}{*}{\textsc{Op-Op}}	& Russian 				& Optional 							& Optional\\
+										& Ukrainian 			& Optional 							& Optional\\
+										& Belarusian 			& Optional							& Optional\\
+										& Latvian				& Optional 							& Optional\\ \midrule
+		\multirow{2}{*}{\textsc{Ob-Op}}	& Slovenian 			& Obligatory						& Optional\\
+										& Polish 				& Obligatory 						& ? Optional\\ \midrule
+		Absent  						& Serbo-Croatian		& Essentially absent 				& Essentially absent \\
+		\lspbottomrule
+	\end{tabularx}
+	\caption[Crosslinguistic data on Polarity Subjunctive and Genitive of Negation]{\label{ch3-tb-variation} Availability of Intensional Subjunctive/Genitive and Polarity Subjunctive/ Genitive of Negation. Crosslinguistic data on Slavic and Baltic languages based on \citet[23]{kagan2012}}
+\end{table}
+
+Extending the analysis of the genitive case in these languages to the subjunctive mood in Spanish is complicated due to these differences.
+On the one hand, if one takes the pattern \textsc{op-op} as in languages like Russian, the account would have to explain why in Spanish there is no variation in mood with intensional predicates (volitional, causatives, directives and emotive-factives), see \tabref{ch3-tb-genitive} for the similarities and differences between the two phenomena.
+On the other hand, extending an analysis of a fully grammaticalized genitive (\textsc{obl-obl}) as in Lithuanian has the problem of explaining why there is variation after negated predicates in Spanish.
+If they were grammaticalized, there should be no alternation.
+One could potentially claim that in Spanish, Intensional Subjunctive is grammaticalized (obligatory), whereas Polarity Subjunctive has not been grammaticalized; but this does not seem to be a frequent grammaticalization path (as observed by its absence in the case of the genitive), and the parallelism across constructions would be lost.
+That is, one would have to explain why in Romance only Intensional Subjunctive has become obligatory, but there is no instance in the literature (at least that I could find), where only Intensional Genitive has become obligatory.
+
+\begin{sidewaystable}
+\footnotesize
+		\begin{tabularx}{\textwidth}{QQllllllQ}
+			\lsptoprule
+			\textbf{Predicate} & \textbf{Verb}   & \textbf{MS}	& \textbf{Russian}  & \textbf{GR}  & \textbf{Reference}	& \textbf{Lithuanian} & \textbf{GL} 	   & \textbf{Reference	}     \\ \midrule 
+			Doxastic 		 & believe			 &  ind			&  verit'  			& acc 			& Native Speaker	 	& tik\.{e}ti   	  & acc  & \citet[317]{ramoniere2015}		 \\
+			Communication	 & say 				 & 	ind			& govorit' 			& acc 			& Native Speaker		& sakyti 	  & acc  &   	\cellcolor{gray!20} LK\v{Z}	 \\
+			Epistemic	 & know				 &  ind		    & znat'    			& acc  			& \citet{becerra2006} & žinoti		  & acc & \citet[40]{bjarnadottir2014}	 \\
+			Fiction			 & dream			 &  ind			& me\v{c}tat’ 			& (pp case)  	& Native Speaker	& sapnuoti       & acc&  \citet[606]{ambrazas1997}  	 	 \\
+			Comissives 		 & promise{\slash}vow			 &  ind			& obe\v{s}\v{c}at’			&  acc 			& \citet[159]{kagan2007}&prisiekti  & acc  &	\cellcolor{gray!20}LK\v{Z}	 \\ \midrule
+			Volition		 & want				 & sbjv			& xotet’   			&\textbf{gen/acc}& \citet[7]{kagan2012}	& nor\.{e}ti	& gen  & \citet[42]{bjarnadottir2014}		 \\
+			Causative	 	 & achieve			 & sbjv			& dobivat'sja 		&\textbf{gen/acc} & \citet[135]{dahl1971}	& pasiekti 	& \textbf{acc}    &	\cellcolor{gray!20}LK\v{Z}	 		 \\
+			Directives  	 & order			 & sbjv			& trebovat'   		&	 \textbf{gen/acc} & \citet[7]{kagan2012}	& reikalauti & gen  & \citet[730]{ramoniere2015} 		 \\
+			Emotive 		 & fear				 & sbjv	    	& bojat’sja  		& \textbf{gen/acc} & \citet[36]{polinsky1996}	& bijoti 	 & gen  & \citet[43]{bjarnadottir2014}  		 \\
+			 Emotive-factive & regret 			 & sbjv 		& sožalet’ 	&(pp case) & Native Speaker & gail\.{e}tis & gen & \citet[172]{sigurdhsson2023}\\
+			\midrule
+			Non-assertive	 & deny 			 & sbjv/(ind)	& otricat'	 		& \textbf{acc}	&	Native Speaker			& neigti& \textbf{acc} &		\cellcolor{gray!20}LK\v{Z}	 	 \\
+			Negated predicate & not V	 		& sbjv/ind 		& ne vižu    		& gen/acc & \citet[34]{neidle1988}& nežino 	& \textbf{gen} & \citet[503]{ambrazas1997} 		 			 \\
+			\lspbottomrule
+		\end{tabularx}
+		\caption[Distribution of mood selection and case assignment per predicate]{Summary of the distribution of Mood and Genitive. Cells in gray mean that at least they take that case, but this does not exclude that they could appear with other cases too. The information for those cells is based on linguistic examples and not on grammatical rules. Bolded text indicates that there is a mismatch between mood and case (i.e., there cannot be a one-to-one mapping between ind-acc and sbjv-gen).  MS = Mood in Spanish, GR = Genitive in Russian, GL = Grammaticalized Genitive in Lithuanian. LK\v{Z} = Lietuvi\c{u} Kalbos \v{Z}odynas (Dictionary of Lithuanian).}
+		\label{ch3-tb-genitive}
+\end{sidewaystable}
+
+In conclusion, although there is indeed a strong correlation between the genitive and the subjunctive, there is not a perfect one-to-one correlation, which complicates a unified analysis. 
+The next chapters, however, will present an analysis that interprets these differences as the result of two competing mechanisms.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%           Semantic Theories                  %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\largerpage
+\section{Semantic theories}
+\label{ch3:sec:semantic_theories}
+
+Even though syntactic accounts were predominant until the 20th century most recent proposals acknowledge the crucial role of semantics in mood selection.
+Determining the precise semantic contribution, however, has proven difficult.
+A traditional intuition, which goes back at least to \citet{bello1847}, proposes that the subjunctive is the form of the \textit{irrealis}.
+Other proposals, among many others, include futurity and non-specificity.
+See \citet{fabregas2014} for a summary of different proposals.
+
+The main problem for defining the meaning of the subjunctive stems from its plurifunctionality. 
+Already in languages like Latin, it had many interpretations and uses: potential,  deliberative, prospective, volitional, hypothetical, etc. \citep{lopezfonsenca2009}.
+Some authors have ascribed this myriad of functions to the fact that the subjunctive in Latin conflates the forms and the meanings of the Indo-European subjunctive and optative moods \citep{magni2010mood}.
+The problem of determining the meaning of mood morphology is, thus, complicated as it interacts with the historical evolution of the forms.\footnote{An in-depth discussion of the semantics of the mood and modal systems in Latin is beyond the scope of this work, but the interested reader is referred to \citet{nunez1991}.}
+
+From a formal perspective within the framework of possible-world semantics, which will be the focus of this book (see coming subsection for more information), two major approaches could be delineated: 
+those that postulate that the subjunctive mood carries a specific meaning such as evaluation \citep{baunaz2022}, a non-null ordering source \citep{giorgi1997}, non-veridicality \citep{giannakidou2009} or model shift \citep{quer1998}, among others; and those that propose that it is a default device and the apparent meaning emerges as a result of competition with other forms \citep{schlenker2005,siegel2009,faulkner2022}.
+
+The following section describes one representative work of each of these two camps. 
+The accounts chosen are \citet{giorgi1997}, where it is proposed that the subjunctive conveys a comparative meaning, and \citet{schlenker2005}, where the subjunctive mood is analyzed as a default without any meaning.  
+Although the main focus will be on these two texts, references to other influential ideas will be mentioned when necessary.
+Before tackling the different proposals, however, a brief overview of the framework of possible world semantics will be introduced.\footnote{See \citet{portner2009} and \citet{von2011intensional} for a book-length introduction to the key notions discussed in this chapter.}
+
+	\subsection{The possible-worlds framework}
+	\label{ch3:subsec:possible_worlds_framework}
+
+There are three key ideas from the possible-worlds framework which constitute the cornerstone of most current semantic accounts of mood, and hence are essential in order to fully engage with the debates on the analyses of mood: (i) the notion of possible world, (ii) the analysis of modals as quantifiers over possible worlds, (iii) the extension of this analysis to attitude predicates.
+
+A possible world is a representation of an actual or non-actual state of affairs/ sets of circumstances \citep{chierchia1990, perry1998,von2011intensional}.
+This notion, which in the philosophical tradition dates back to the work of Leibniz, has played a key role in first-order modal logic and semantics \parencite{menzel2016}. In particular, this idea has been very fruitful in the study of phenomena that involve modal displacement in natural language. 
+For example, the conditional proposition in \eqref{ch3-ex-modal-displacement} does not make a claim about the actual world, but about a world in which the car has not broken.
+
+
+	\ea \label{ch3-ex-modal-displacement} If the car hadn't broken last week, they would be traveling to Greece. \z
+	
+In order to account for this, the interpretation function (a function that maps each propositional letter of that language to a truth value) from \citet{heim1998} is relativized to a possible world: $\llbracket . \rrbracket^{w,g}$, see \eqref{ch3-ex-world-parameter}.
+In the absence of shifting devices the sentence is evaluated in the actual world ($w_0$), see \eqref{ch3-ex-no-shifting}.  
+However, an expression such as \textit{in the world of Chants of Sennaar} shifts the world parameter to a different possible world $w'$, see \eqref{ch3-ex-shifting}.
+
+
+	\ea \label{ch3-ex-world-parameter}$\llbracket$ a child speaks Anchorite $\rrbracket^{w,g}$ = 1 
+	iff $\exists$x [CHILD(x,w) $\wedge$ SPEAKS(x,a,w)]
+	\z
+	
+	\ea \label{ch3-ex-no-shifting} $\llbracket$ a child speaks Anchorite $\rrbracket^{w_0,g}$ = 1 
+	iff $\exists$x [CHILD(x,$w_0$) $\wedge$ SPEAKS(x,a,$w_0$)]
+	\z
+	
+	
+	\ea \label{ch3-ex-shifting} $\llbracket$In the world of Chants of Sennaar, a child speaks Anchorite $\rrbracket^{w_0,g}$ = 1\\
+	\textit{iff the world w' as described in Chants of Sennaar  is such that}:\\
+	$\llbracket$a child speaks Anchorite $\rrbracket^{w',g}$ \\
+	\textit{iff the world w' as described in Chaants of Sennaar is such that}: \\
+	$\exists$x [CHILD(x,$w'$) $\wedge$ SPEAKS(x,a,$w'$)]
+	\z
+
+This is known as the extensional view: a sentence returns at a given world $w$ a truth value.
+However, in addition to this, we'll need the intensional view, whereby a sentence expresses a proposition or thought which can be modeled as a set of possible worlds (or equivalently its characteristic function\footnote{For any set A, its characteristic function $f$ is the function that, for any $x \in A$, $f(x)=1$ and for any $x \not\in A$,$f(x)=0$ \citep[24]{heim1998}. In the following discussions I will be switching from set view to the function view freely.}, see \eqref{ch3-ex-slinky}).
+That is, the proposition a sentence expresses can be associated with the set of possible worlds in which it is true or a function which assigns to each relevant world a truth value \citep{von2011intensional,chierchia1990}.
+
+
+	\ea \label{ch3-ex-slinky}
+		\ea \label{ch3-ex-slinky0} $\llbracket \text{Slinky is running} \rrbracket_{\mbox{\textcent}}^{g}$\\
+		\{$w$: Slinky is running in $w$\}\\
+		\ex \label{slinky1}$\llbracket \text{Slinky is running} \rrbracket_{\mbox{\textcent}}^{g}$\\
+		= $\lambda w'$. RUN(s,$w'$)
+		\z
+	\z
+
+Under this framework, modals are then interpreted as quantifiers over possible worlds.
+Following \citet{kratzer1981}, modals bring in quantificational force (existential or universal) and the worlds it quantifies over which are determined by context, see \eqref{ch3-ex-slinky2}.
+
+
+	\ea \label{ch3-ex-slinky2} Slinky must be running\\
+						$\llbracket[$must pro$_{1,<s,<s,t>>}$] [Slinky is running]$\rrbracket^{w,g} =1$\\
+						iff $\forall w’$ [$w’$ is compatible with the evidence in $w$ $\rightarrow$ RUN(s,$w’$)]
+	\z
+
+Key for our purposes is that this modal analysis is usually extended to account for propositional attitude verbs \citep{hintikka1961}.
+Expressions like \textit{believe, know, doubt}, etc., are said to express relations between individuals and propositions.
+Each of these verbs introduces a modal force (existential/universal) and a particular set of worlds relative to the attitude holder and the evaluation world \textit{w}.
+
+For example, the verb \textit{believe}  brings in universal quantificational force ($\forall$) and the set of worlds it quantifies over ($\cap$\textbf{Dox}$_y$(w)), see \eqref{ch3-ex-believe}.
+This set of worlds is obtained by taking the set of propositions a given attitude holder believes in (Dox$_y$(w)) and intersecting those propositions.
+Given that a proposition is defined as a set of possible worlds, by taking the big intersection\footnote{For any sets A and B, $A\cap B$ represents the intersection of the two sets (i.e., the set containing all the elements shared by A and B). The big intersection of a set of sets \textbf{A}, $\cap \textbf{A}$, is the set consisting of all the elements shared by all the sets in \textbf{A} \citep[194]{odonell2006}.
+
+$$\bigcap_{i=1}^{n} A_i= A_1 \cap A_2 ...\cap A_n$$} of all these propositions we obtain a set of worlds, see (\ref{ch3-ex-dox}-\ref{ch3-ex-intersect-dox}).
+
+
+\ea \label{ch3-ex-believe} $\llbracket$ believe $\rrbracket^{w,g}$ = $[$ $\lambda$p$_{<s,t>}$.[$\lambda$y$_e$. $\forall$w" [w" $\in$ $\cap$\textbf{Dox}$_y$(w) $\rightarrow$ p(w")=1 ] ] $]$
+\z
+
+\ea \label{ch3-ex-dox} Dox$_y$(w) = \{p$_1$,p$_2$,p$_3$,...\} = \{\{w$_1$,w$_2$,w$_3$\},\{w$_1$,w$_3$\},\{w$_1$,w$_3$,w$_8$\}... \}
+\z
+
+\ea \label{ch3-ex-intersect-dox}$\cap$Dox$_y$(w)=\{w$_1$,w$_3$\}
+\z
+
+These sets of propositions are commonly referred to as Conversational Backgrounds and have different flavors depending on the attitude predicate.
+The following is a list of the ones that will be used in this book:
+
+
+\begin{itemize}
+	\item Epistemic (epi): sets of facts known in $w$.
+	\item Doxastic (dox): set of beliefs in $w$.  
+	\item Deontic (deo): set of rules in force in $w$.
+	\item Bouletic (bou): set of desires in $w$.
+	\item Circumstantial (circ): set of circumstances in $w$. 
+	\item Stereotypical (stereo): set of expectations concerning what $w$ is like.
+	\item Reported Common Ground (rpg): set of what has been said in $w$.
+	\item Teleological (teleo): set of means that are possible or necessary for achieving a particular goal in $w$.
+\end{itemize}
+
+Most current accounts derive the distribution of mood based on how the semantic features of the indicative and the subjunctive interact with these conversational backgrounds.
+In the following subsections, and building on the theory presented in this section, some of the most important theories of the subjunctive mood are discussed.
+
+\subsection{Subjunctive as meaningful: Non-null ordering source }
+\label{ch3:sec:subjunctive_as_meaningfull}
+
+\citet{giorgi1997} proposed an analysis of mood morphology couched in \citet{kratzer1981}'s theory of modality.
+In this approach, the different interpretations of modal expressions emerge out of the interplay of three components: the Modal Force (MF), the Modal Base (MB) and an  Ordering Source (OS). 
+The force indicates whether the modal is existential or universal, the modal base represents the set of worlds where an expression is evaluated and the ordering source orders the worlds according to the degree they adhere to an ideal (likelihood, preference, etc.).
+Allowing the interpretation to depend on two conversational backgrounds rather than one, this system can capture a wide range of interpretations that the previous accounts of modality could not handle, including graded modal notions (\textit{slight possibility, weak necessity, better possibility}, etc.), inconsistencies in conversational backgrounds and interactions between modals and conditionals.
+Take for example the case of the modal verb \textit{must} which can have several different modal interpretations -- \textit{epistemic, deontic, bouletic,} etc. --, see \eqref{ch3-ex-must}.
+Under this approach to modality, the differences can be accounted for in terms of differences in the conversational backgrounds. 
+For example, sentences \eqref{ch3-ex-must2}-\eqref{ch3-ex-must4} all  take a \textit{circumstantial} modal base, but importantly they all have different ordering sources, thus deriving different interpretations \citep[73]{portner2009}.
+
+
+	\ea \label{ch3-ex-must}
+		\ea \label{ch3-ex-must1} The book must have been stolen. (MB: Epistemic, OS: Doxastic)
+		\ex \label{ch3-ex-must2} You must pay a fine. (MB: Circumstantial, OS: Teleological)
+		\ex \label{ch3-ex-must3} I must win the race. (MB: Circumstantial, OS: Bouletic)
+		\ex \label{ch3-ex-must4} We all must die. (MB: Circumstantial, OS: empty)
+		\z
+	\z
+
+This analysis, which was originally developed to account for the behavior of modal auxiliaries, has been extended to account for attitude predicates as well.
+For example, a non-factive doxastic-predicate like \textit{believe}, see (\ref{ch3-ex-gonzalo}), would have a \textit{doxastic} modal base -- the set of propositions that an agent (in this case Gonzalo) believes about the world of evaluation (i.e., the real world or $w_0$) -- and a null ordering source, as there is no ordering of the relevant worlds according to any specified parameter. 
+
+	\ea \label{ch3-ex-gonzalo} Gonzalo believes ants are fascinating. \z 
+	\ea $\lambda w_0$. $\forall$w [w  $\in \cap$\textbf{Dox}$_{gonzalo}$(w$_0$) $\rightarrow$ ants are fascinating in w] \z
+
+In contrast, a predicate like \textit{want}, see (\ref{ch3-ex-buletic}), would consist of a doxastic (\textit{dox}) modal base \textbf{and} a \textit{bouletic} (\textit{boul}) ordering source  which ranks the worlds according to the desires of the matrix subject \citep{heim1992presupposition,von2011intensional}.\footnote{
+In this approach the modal base is doxastic because the relevant alternatives are those the agent believes will be realizable.}
+In this case, a world in which Ana sees the northern lights is preferable to a world in which she doesn’t.
+
+
+	\ea \label{ch3-ex-buletic} Ana wants to see the northern lights. \z
+	\ea $\lambda w_{0}$. $\forall$w $\in \cap$\textbf{Dox}$_{Ana}$(w$_0$) [Sim$_w$ ($\lambda$w'. Ana sees the northern lights in w') $>_{\textbf{Boul}_{Ana}(w_0)}$  Sim$_w$ ($\lambda$w'.$\neg$ Ana sees the northern lights in w') ] \z
+
+In broad lines, \citet{giorgi1997}'s proposal is that if a predicate contains a non-null ordering source (e.g., \textit{want}) the predicate will select the subjunctive mood, else the indicative will be used. Applying the analysis to Spanish,\footnote{I restrict the discussion to Spanish. \citet{portner1997} shows that the account has other problems in languages like French with predicates such as \textit{hope}, \textit{be possible} and \textit{be probable}.} the account predicts correctly the behavior of a wide array of verbs. Doxastic \eqref{ch3-ex-epistemic}, epistemic \eqref{ch3-ex-semi-factive2}, communication \eqref{ch3-ex-communication-verbs}, and fiction verbs \eqref{ch3-ex-fiction-verbs} all have been argued to have a null ordering source and they all select the indicative in Spanish.
+
+
+	\ea Ordering source: null $\rightarrow$ indicative
+		\ea \label{ch3-ex-epistemic} $\llbracket$ x thinks/believes that p $\rrbracket^{w_0}$\\
+		$\forall w [w \in \cap Dox_x(w_0) \rightarrow p(w)]$
+		\ex \label{ch3-ex-semi-factive2} $\llbracket$ x knows that p $\rrbracket^{w_0}$\\
+		$\forall w [w \in \cap Epi_x(w_0) \rightarrow p(w)]$
+		\ex \label{ch3-ex-communication-verbs}$\llbracket$ x says that p $\rrbracket^{w_0}$\\
+		$\forall w [w \in \cap Rpg_x(w_0) \rightarrow p(w)]$
+		\ex \label{ch3-ex-fiction-verbs}$\llbracket$ x dreams that p $\rrbracket^{w_0}$\\
+		$\forall w [w \in \cap Drm_x(w_0) \rightarrow p(w)]$
+		\z
+	\z
+
+Volition \eqref{ch3-ex-volitive}, directives \eqref{ch3-ex-directives}, emotive-factives \eqref{ch3-ex-factive-emotives} and modal verbs \eqref{ch3-ex-probable}, on the other hand, have been argued to contain ordering sources in their semantics \citep{portner2020}, and select the subjunctive mood in Spanish. 
+
+
+	\ea Ordering source: non-null $\rightarrow$ subjunctive
+		\ea \label{ch3-ex-volitive} $\llbracket$ x wants that p $\rrbracket^{w_0}$\\
+		$\forall w \in \cap Dox_x(w_0) [ Sim_w(p) >_{Bou_x(w_0)} Sim_w(\neg p) ]$
+		\ex \label{ch3-ex-directives}$\llbracket$ x orders that p $\rrbracket^{w_0}$\\
+		$\forall w \in \cap Rpg_x(w_0)[Sim_w(p) >_{Deo_x(w_0)} Sim_w(\neg p)]$
+		\ex \label{ch3-ex-factive-emotives} $\llbracket$ x regrets that p $\rrbracket^{w_0}$\\
+		$\forall w \in \cap Dox_x(w_0) [ Sim_w(\neg p) >_{Bou_x(w_0)} Sim_w(p) ]$
+		\ex \label{ch3-ex-probable} $\llbracket$ is probable that p $\rrbracket^{w_0}$\\
+		$\forall w \in \cap Circ(w_0) [ Sim_w(p) >_{Stereo(w_0)} Sim_w(\neg p) ]$
+		\z
+	\z
+
+However, there are a few predicates that this analysis does not capture. Among them are: commitment/commissive verbs such as \textit{promise}, which do have an ordering source \citep[130]{silk2018} and notwithstanding take the indicative (\ref{ch3-ex-commitment}), and non-assertive verbs like \textit{deny} which have a null ordering source according to most accounts, but usually select the subjunctive mood in Spanish (\ref{ch3-ex-deny}).\footnote{For simplicity and following \citet{schlenker2005}, \textit{deny} has been analyzed as \textit{claim that not p}.}
+
+	\ea Problematic predicates: non-null $\rightarrow$ indicative \label{ch3-ex-commitment} \\
+		$\llbracket$ x promises that p $\rrbracket^{w_0}$\\
+		$\forall w \in \cap Rpg_x(w_0) [ Sim_w(p) >_{Deo_x(w_0)} Sim_w(\neg p) ]$
+	\z
+	\ea \label{ch3-ex-deny}Problematic predicates: null $\rightarrow$ subjunctive\\
+		$\llbracket$ x denies that p $\rrbracket^{w_0}$\\
+		$\forall w [w \in \cap Rpg_x(w_0) \rightarrow \neg p(w)]$
+	\z
+
+Several current accounts have tried to modify the ordering source idea to accommodate a wider range of verbs.
+For example, \citet{baunaz2022} have proposed that the key notion is evaluation rather than comparison, and \citet{portner2020} have proposed a unification mechanism whereby two backgrounds may function as one under certain well-defined circumstances.
+Despite these advancements, the theory still runs into problems accounting for the use of the subjunctive mood after the predicates in (\ref{ch3-ex-deny}).\footnote{Moreover, extending the analysis to explain Polarity Subjunctive is not trivial, as the authors acknowledge.}
+	
+\subsection{Subjunctive as a default: Referentiality}
+\label{ch3:subsec:referential}
+
+\citet{schlenker2005}'s analysis of mood follows the Referential Approach in treating mood morphology  as a variable-based logical form.\footnote{In particular, it follows the work by \citet{stone1997} which proposes that the same mechanism used to account for the anaphoric behavior of pronouns and tenses should be applicable to verbal morphology.}
+That is, mood morphology introduces at Logical Form a variable and some  features which impose presuppositions.\
+The difference between the indicative and the subjunctive reduces to the indicative carrying the presupposition that the world denoted by $w$ lies in the Context Set (CS)\footnote{The set of worlds compatible with what the speaker presupposes.} of an attitude holder $x'$ at time $t'$ in world $w'$; whereas the subjunctive carries no presupposition. 
+The lexical entries for the indicative and the subjunctive appear in \eqref{ind} and \eqref{subj}, respectively.
+
+
+	\ea 
+		\ea \label{ind} $\llbracket Ind_2^{pro1}$$\rrbracket^g$ is defined only if g(2)$\in$g(1), that is, only if g(2) $\in$ CS\footnote{CS here can refer to the Context Set of the speaker (CS*) the Context Set of the matrix subject (Dox$_{subject}$($w_0$)) or the Context Set of another attitude holder salient in the context (Dox$_{x}$($w_0$)) \citep{schlenker2005}.};\\  if defined, $\llbracket Ind_2^{pro1}$$\rrbracket^g$= g(2)
+		\ex \label{subj}$\llbracket sbjv^{pro1}$$\rrbracket^g$ always defined;\\
+		if defined $\llbracket sbjv^{pro1}$$\rrbracket^g$ = g(2)
+		\z
+	\z
+
+As such, indicative clauses are partial functions whose domain is restricted to the worlds in a Context Set (\ref{ch3-ex-ind-clause}), whereas subjunctive clauses are total functions and thus are always defined (\ref{ch3-ex-subj-clause}).
+
+	\ea \label{ch3-ex-ind-clause} $\llbracket$ that Mary walks at $Ind_2^{pro1}$ $\rrbracket$ =\\
+	$\lambda w': w' \in Dox_x(w_0).$ Mary runs in $w'$
+	\z
+	\ea \label{ch3-ex-subj-clause} $\llbracket$ that Mary walks at $sbjv^{pro1}$ $\rrbracket$ =\\
+	$\lambda w'$: \sout{$w' \in Dox_x(w_0)$}. Mary runs in $w'$
+	\z
+
+In the case of a plain affirmative sentence such as (\ref{ch3-ex-plain}), the anchor would be the CS of the speaker (CS*). 
+If one attempts to follow the sentence with the continuation `I don't believe so', the sentence becomes semantically odd.\footnote{The literature refers to this effect as Moore's Paradox \citep{giannakidou2017}.} 
+The reason being that the indicative indicates that the world of evaluation lies in the Dox$_{speaker}$($w_0$) but the continuation states that $w$ does not belong to the Dox$_{speaker}$($w_0$).
+Thus\n{,} the analysis predicts the correct behavior for asserted clauses. 
+
+
+	\ea {\label{ch3-ex-plain}
+		\gll María camina.\\
+		Mary walk.\textsc{prs.ind}\\}\jambox*{(Spanish)}
+		\glt `Mary walks.'
+	\z 
+
+	\ea $\lambda$w$_0$: w$_{0}$ $\in$ CS* . WALKS$_{w_{0}}$(m) \z
+
+	\ea 
+		\gll $\#$ María camina, pero yo no lo creo. \\
+		 {} Mary walks but I not it believe. \\
+		 \glt `$\#$ Mary walks, but I don't believe so.'
+	\z
+
+
+When looking at embedded clauses the analysis also predicts (mostly) the correct behavior of epistemic predicates like \textit{believe}.
+In this case, again the embedded clause in the indicative will carry the presupposition that the world of evaluation lies in an accessible CS.
+There are two possible options: the CS is that of the matrix subject, or the CS is that of the speaker.
+If the first option is taken, then we derive the correct result (\ref{ch3-ex-gonzalo2}).
+However, if the Context Set of the speaker (CS*) is taken, we do not obtain the correct result, see (\ref{ch3-ex-gonzalo3}).
+The active domain would be the CS of the speaker but the matrix predicate requires to search for worlds in Dox$_{Gonzalo}$($w_0$).
+We would expect to find utterances in which uttering (\ref{ch3-ex-gonzalo0}) would convey the meaning that the speaker is committed to it, but this is not the case: 
+
+
+	\ea \label{ch3-ex-gonzalo0} Gonzalo believes that ants are fascinating. 
+		\ea \label{ch3-ex-gonzalo2} $\lambda$w$_0$. $\forall$w [w  $\in \cap$Dox$_{g}$(w$_0$) $\rightarrow$ $\lambda w' : w' \in  \textbf{Dox}_{g}(w').$ants are fascinating in w' ]
+		\ex \label{ch3-ex-gonzalo3} $\lambda$w$_0$. $\forall$w [w  $\in \cap$Dox$_{g}$(w$_0$) $\rightarrow$ $\lambda w' : w' \in $ \textbf{CS*}.ants are fascinating in w']
+		\z
+	\z
+	
+This, however, need not be fatal for the analysis if one assumes that there is a mechanism that restricts which is the available CS.
+One option would be to add a locality constraint, so that given the presence of the matrix subject the embedded clauses never select for the CS*. 
+
+The account also predicts the correct selectional pattern for epistemic verbs (e.g., \textit{know}), communication verbs (e.g., \textit{say}), and commissive verbs (e.g., \textit{promise}).
+Given that the Epistemic Set and the Reported Common Ground Set are subsets of the Doxastic set of a given individual (assuming, of course, that in the general case people don't lie), the worlds that need to be accessed are all active, and hence the indicative should be used.
+
+Moving on to embedded subjunctive clauses, \citet{schlenker2005} proposes that those predicates that select the subjunctive have a semantics that needs to access worlds outside the active domain.
+For example, an emotive-factive predicate as in (\ref{ch3-ex-emotivefactive}) conveys two pieces of meaning: i)  Martín believes today is Friday; and ii) if it were not Friday, Martín would be less happy (counterfactual thinking).
+Because of this second piece of meaning, the worlds that need to be accessed are outside of the active domain (outside Martín's Context Set), and hence the subjunctive must be selected. 
+
+
+	\ea \label{ch3-ex-emotivefactive} Martín is happy that finally it is Friday.\\
+		\textit{Counterfactual:} if it were not Friday, Martín would be less happy.
+	\z
+
+This analysis can be extended to explain causative verbs which select the subjunctive in Spanish.
+Following \citet{lewis1973}'s Counterfactual Theory of causation, sentence \eqref{ch3-ex-cause} conveys the counterfactual meaning that \textit{if it hadn't rained, the river wouldn't have overflowed} \citep{menzies2001}.
+Thus, like in the previous case, the worlds that need to be accessed are outside of the active domain (in this case it would be the speaker's Context Set, as there is no intervening matrix subject), and the subjunctive must be used.
+
+
+	\ea \label{ch3-ex-cause} The heavy rains caused the river to overflow.\\
+		\textit{Counterfactual:} If it hadn't rained, the river wouldn't have overflowed.
+	\z
+
+Additionally, the account might be capable of explaining why directives can select the subjunctive.
+The worlds that need to be accessed can be outside the Dox$_{sp}$($w_0$).
+For example\n{,} in a situation in which a speaker gives an order even if they believe it to be impossible (\ref{ch3-ex-infinitemountain}).
+In this regard \textit{promise} and \textit{order} are different in the sense that one could order impossible things, but
+one cannot promise impossible things.
+See also \citet{portner2012mood} for other relevant differences between these two predicates. 
+
+
+	\ea \label{ch3-ex-infinitemountain}As punishment, he ordered them to reach the top of the infinite mountain. \z
+	\ea ?? I promised that this weekend will last forever (non-metaphorical)\z
+
+Despite being able to derive a wide range of predicates, there are some potential problems with this account.
+First, regarding volitional predicates, under an analysis which postulates a doxastic modal base, it is not entirely clear why these verbs select the subjunctive.
+It must be said, though, that several authors (e.g., \citealt{villalta2008}) have argued that these predicates do not have such a modal base, in which case these predicates would not be a problem for the theory.
+
+Second, looking at fiction verbs like \textit{dream}, the account only holds if one takes a broad definition of CS. That is, if instead of defining the Context Set as the set of worlds compatible with what an individual believes about the real world, one loosens the definition and allows for a fictional CS. 
+
+Thirdly, the mechanism as to when each of the different CS are available needs to be refined. For example, in order to account for the behavior of non-assertive predicates like \textit{deny}, \citet{schlenker2005} proposes that three CSs are available.
+If the CS chosen is the matrix subject's one, the use of the indicative would lead to a semantic contradiction (assuming the speaker is not lying).
+That is, using the indicative would convey the meaning that the worlds compatible with what John  claims not to be the case are all compatible with what John believes to be the case.
+Thus, the subjunctive is the preferred option in these cases.
+However, there is the possibility that instead of anchoring the world of evaluation to the matrix subject, it is anchored to the speaker (\ref{ch3-ex-sp}), in which case we obtain a factive reading of \textit{deny}, or to some other salient individual (\ref{ch3-ex-contradictory}), in which case the meaning conveyed will be that John is trying to challenge what is thought or said by that other salient individual in the discourse. 
+
+
+	\ea 
+		John said that Mary doesn't run. 
+	\z 
+	\ea $\lambda$w$_0$. SAY$_{w_0}$ (j, $\lambda$ w: w $\in$ Dox$_{j}$w$_0$. $\neg$ RUN(m) ) \z
+	\ea \label{ch3-ex-sp} $\lambda$w$_0$. SAY$_{w_0}$ (j, $\lambda$ w: w $\in$ CS*. $\neg$ RUN(m) ) \z
+	\ea \label{ch3-ex-contradictory} $\lambda$w$_0$. SAY$_{w_0}$ (j, $\lambda$ w: w $\in$ CS'. $\neg$ RUN(m) ) \z
+
+One problem would be that for epistemic predicates like \textit{think} these other options do not seem to be available, but they would be for \textit{deny}. 
+
+Lastly, and to conclude, although the analysis has been extended by \citet{montero2023} to account for cases of mood alternations under negated predicates, the proposal is only capable of explaining the behavior of semi-factive verbs and does not explain, at least in its current form, the alternation with non-factive predicates. 
+
+\citet{montero2023}'s analysis combines the insights from \citet{schlenker2005} with \citet{romoli2015}'s  scalar approach to the presuppositions of soft triggers.
+\citet{romoli2015} proposes to derive ``soft presuppositions”  (those triggered by, for example, semi-factive predicates) as scalar conversational implicatures.
+A negative clause (\ref{ch3-ex-negative}) has a set of lexical alternatives of which it is the weakest element (\ref{ch3-ex-alternatives}).
+To these alternatives the operation called Exhaustification -- which takes a proposition \textit{p} and a set of alternatives \textit{Alt(p)} as arguments and outputs the negation of all innocently excludable alternatives -- applies, leading to the result in (\ref{ch3-ex-exh}).
+Thus, these expressions convey two pieces of information, the asserted part (\textit{$\neg$ KNEW(j, RAN(m))}) and the implicated part (\textit{RAN(m)}).
+
+	\ea\label{ch3-ex-negative} 
+		\gll John no sabía que María corría/ corriese.\\
+			 John not knew that Mary ran.\textsc{ind} ran.\textsc{sbjv}\\		  
+		\glt `John didn't know that Mary ran.'
+	
+		\ea \label{ch3-ex-alternatives}Alt: { $\neg$KNEW(j, RAN(m))$_{weak}$ , $\neg$RAN(m)$_{strong}$ }
+		\ex \label{ch3-ex-exh} Exh: $\neg$ KNEW(j, RAN(m)) $\land$ RAN(m)
+		\z
+	\z
+
+When the mood morphology is taken into account we get the following meanings.
+If the indicative is used the asserted part leads only to near trivial presuppositions -- that Epi$_{w_0(j)}$ $\subseteq$ Dox$_{w_0(j)}$ -- the implicated part\n{,} however\n{,} triggers the emergence of speaker commitment (\ref{ch3-ex-tc:know2}).
+If the subjunctive is used no such presupposition emerges (\ref{ch3-ex-tc:know4}): 
+
+	\ea \label{ch3-ex-ind.montero-romero}
+		\gll John no sabía que María corría.\\
+		John not knew that Mary ran.\textsc{ind}\\
+		\ea \label{ch3-ex-tc:know1} $\lambda$w$_{0}.$ $\neg$ KNEW$_{w_0}$ (j,  $\lambda w:	w \in  Dox_{w_0}\text{(j)}.$  RAN$_w$(m))
+		\ex \label{ch3-ex-tc:know2} $\lambda$w: w $\in$ CS* . RAN$_w$(m) 
+        $\longrightarrow$ speaker's commitment to $p$
+		\z
+	\z
+
+	\ea \label{ch3-ex-sub.montero-romero}
+		\gll John no sabía que María corriese.\\
+		John not knew that Mary ran.\textsc{sbjv}\\
+		\ea \label{ch3-ex-tc:know3} $\lambda$w$_{0}.$ $\neg$ KNEW$_{w_0}$ (j,  $\lambda w:\text{\sout{w $\in$  Dox$_{w_0}(j)$}}.$  RAN$_w$(m))
+		\ex \label{ch3-ex-tc:know4} $\lambda$w:\sout{w $\in$ CS*} . RAN$_w$(m)
+		\z
+	\z
+
+Non-factive predicates, on the other hand, do not give rise to an ordered set of alternatives (\ref{ch3-ex-say}).
+Thus, the only piece of meaning they convey is the assertive part, and no speaker commitment emerges in either case (\ref{ch3-ex-say-asserted-ind}-\ref{ch3-ex-say-asserted-subj}).
+According to Maximize Presuppositions (MP!) if two alternatives are truth-conditionally equivalent the one with the strongest presuppositions should be used. 
+In this case, given that only the indicative carries any presupposition (i.e., it's stronger), the theory predicts that only the indicative would be used in these cases.
+
+
+\ea \label{ch3-ex-say}$\neg$SAID(j, RAN(m)) \z
+	\ea \label{ch3-ex-say-asserted-ind}
+		\gll John no dijo que María corría.\\
+			 John didn't say that Mary ran.\textsc{ind}\\
+		\ea  $\lambda$w$_{0}.$ $\neg$ SAID$_{w_0}$ (j,  $\lambda w: w \in  Dox_{w_0}\text{(j)}.$  RAN$_w$(m)) 
+		\z
+	\z
+	\ea \label{ch3-ex-say-asserted-subj}
+		\gll John no dijo que María corriese.\\
+		John didn't say that Mary ran.\textsc{sbjv}\\
+		\ea  $\lambda$w$_{0}.$ $\neg$ SAID$_{w_0}$ (j,  $\lambda w: \text{\sout{w $\in  Dox_{w_0}$(j)}}.$  RAN$_w$(m)) 
+		\z
+	\z
+
+The account thus predicts that in cases of negation, there would be alternation between the indicative and the subjunctive, and that this difference would reflect a difference in speaker commitment.
+The account, however, cannot explain why there is also alternation with other negated non-factive predicates.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%           		 Summary                     %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Extensions to polarity mood}
+\label{ch3:sec:summary}
+
+The distribution of the subjunctive has been argued to be similar to two other syntactic phenomena: V2 in Germanic, and Intensional Genitive/Genitive of Negation in the Slavic/Baltic languages.
+Although the phenomena in question do have a strikingly similar distribution, the parallelisms are not perfect.
+\tabref{ch3-tb-summary} summarizes the similarities and differences between Mood in Spanish (MS), Verb Second in German (V2G), Genitive in Russian (GR), and grammaticalized Genitive in Lithuanian (GL).
+Semantic approaches also have problems deriving the correct selection pattern for Spanish mood.
+Importantly, both intensional accounts explored in this chapter have problems accounting for Polarity Subjunctive and non-assertive predicates like \textit{deny} (and the same applies to other intensional accounts).
+In addition, fiction verbs pose a problem for the theories based on the notion of Context Set, like \citet{schlenker2005}'s Referential theory.
+
+\begin{table}
+	\footnotesize
+	\begin{tabular}{l  c  c c c  c c  }
+		\lsptoprule
+		&   & \multicolumn{3}{c}{\textbf{Syntactic approaches}} & \multicolumn{2}{c}{\textbf{Semantic approaches}} \\
+		\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+		\textbf{Predicate}  & \textbf{MS}& \textbf{V2G} 	& \textbf{GR} 		& \textbf{GL} 	& \textbf{Ordering}  & \textbf{Referential} \\\midrule 
+		Epistemic 			&  ind		 & (no)V2  			& acc \ding{51} 	& acc \ding{51} & ind \ding{51} 	 & ind \ding{51}  \\
+		Communication	    & 	ind		 & (no)V2 			& acc \ding{51}  	& acc \ding{51} & ind \ding{51} 	 & ind \ding{51} \\
+		Doxastic	 	&  ind		 & (no)V2 			& acc \ding{51}  	& acc \ding{51} & ind \ding{51} 	 & ind \ding{51}  \\
+		Fiction			 	& ind		 & (no)V2 			& (pp case)  		& acc \ding{51} & ind \ding{51} 	 & ind ? \\
+		Commissives 		&  ind		 & ? 				& acc \ding{51}   	& acc \ding{51} & sbjv \ding{55}	 & ind \ding{51} \\ \midrule
+		Volition		 	& sbjv		 & noV2 \ding{51} 	& gen/acc   	 	& gen \ding{51} & sbjv \ding{51}  	 & sbjv \ding{51} 	\\
+		Causative	 	    & sbjv 		 & noV2 \ding{51} 	& gen/acc   	 	& acc   		& sbjv \ding{51}   	 & sbjv \ding{51}  \\
+		Directive  	 	& sbjv		 & noV2  \ding{51} 	& gen/acc 	 		& gen \ding{51} & sbjv \ding{51} 	 & sbjv \ding{51}  \\
+		Emotive		     	& sbjv   	 & noV2 \ding{51} 	& gen/acc 	 		& gen \ding{51} & sbjv \ding{51}  	 & sbjv \ding{51}  \\
+		Emotive-factive     & sbjv 		 & noV2 \ding{51}   & (pp case) 		& gen \ding{51} & sbjv \ding{51}  	 & sbjv \ding{51}  \\
+		Non-assertive	 	& sbjv/(ind) & noV2 \ding{51} 	& acc				& acc 			& ind \ding{55}		 & sbjv \ding{55} \\ \midrule
+		neg. semi-factives 	& sbjv/ind	 & noV2 			& gen/acc \ding{51} & gen 		 	& ind \ding{55} 	 & ind/sbjv \ding{51} 	\\
+		neg. non-factives 	& sbjv/ind	 & noV2 			& gen/acc \ding{51} & gen 			& ind \ding{55}		 & ind \ding{55}\\
+		\lspbottomrule
+	\end{tabular}
+\caption[Summary of previous accounts]{\label{ch3-tb-summary} Summary of the distribution of Mood, V2 and Genitive and the predictions of the semantic proposal. MS = Mood in Spanish, V2G = V2 in German, GR = Genitive in Russian, GL = Grammaticalized Genitive in Lithuanian.}
+\end{table}
+
+Despite the problems, something interesting is that by combining the predictions of the referential approach with the predictions of having a grammaticalized genitive (assuming the genitive is the equivalent of the subjunctive and the accusative of the indicative) one obtains a result very similar to the one desired, see  \tabref{ch3-tb-predictions}.\footnote{The only major problem might be causative predicates for which there is variation predicted, but mood in Romance does not show such variation.
+It is interesting, however, that causative would take accusative case in Lithuanian given that in Russian this predicate does show the alternation between genitive and accusative.
+That is, it seems that the rest of the paradigm of verbs that allow the alternation genitive was grammaticalized, but causatives grammaticalized in the opposite direction.
+Historical exploration of this development could elucidate the reasons for this difference.}
+Importantly, the correct pattern would be obtained for non-assertive and negated predicates, which are the two predicates that most semantics accounts have problems explaining.
+
+\begin{table}
+	\begin{tabularx}{\textwidth}{XXXl}
+		\lsptoprule
+		\textbf{Predicate} 	&\textbf{GL} 	& \textbf{Referential} 	& \textbf{Both (GL+Referential)}\\
+		\midrule
+		believe 			& acc(ind) 		& ind 					& ind\\
+		say 				& acc(ind) 		& ind 					& ind\\
+		know 				& acc(ind) 		& ind 					& ind\\
+		dream 				&acc(ind) 		& ind 					& ind\\
+		promise 			&acc(ind) 		& ind 					& ind\\
+		want 				& gen(sbjv)		& sbjv 					& sbjv\\
+		achieve 			& acc(ind)		& sbjv					& ind/sbjv\\
+		order 				& gen(sbjv) 	& sbjv					& sbjv\\
+		fear 				& gen(sbjv) 	& sbjv					& sbjv\\
+		regret 				& gen(sbjv) 	& sbjv 					& sbjv\\
+		deny 				& acc(ind) 		& sbjv					& ind/sbjv\\
+		not know 			& gen(sbjv) 	& ind/sbjv 				& sbjv/ind\\
+		not believe			& gen(sbjv) 	& ind 					& sbjv/ind\\
+		\lspbottomrule
+	\end{tabularx}
+	\caption[Predictions under the competing grammars framework to mood selection]{\label{ch3-tb-predictions}Predictions of mood selection under a combined system.} 
+\end{table}
+
+The key idea that will be explored in more depth in the next chapter is that the present-day Spanish mood pattern may be the result of multiple competing grammars.
+In particular, one that is semantic and one that is syntactic. 
+This is not a radical solution, as there is ample evidence that hybrid features (semantic and syntactic) are present in the nominal system as well.
+
+
+For instance, several studies have shown that some nouns, known as hybrid nouns, can trigger either syntactic or semantic agreement in the exponents.
+The interesting aspect about these nouns is that they can trigger both syntactic and semantic agreement within the same DP/clause \parencite{landau2016dp, wechsler2000theory}.
+Sentence \eqref{ch3-ex-hybrid-gender} illustrates this phenomenon in Russian, where the noun \textit{doctor} triggers masculine syntactic agreement on the adjective \textit{new}, but feminine semantic agreement on the verb (given that the referent is female).
+It is important to highlight that this type of hybrid agreement is also possible within the nominal phrase. 
+For example, in Russian when there are several adjectives in the nominal phrase, see \eqref{ch3-ex-hybrid-gender-adjectives}, the one that is furthest away from the noun can, to a certain extent, show semantic agreement, while the one that is closest to the noun shows syntactic agreement \citep{smith2017possible}.
+Similar patterns are also observed in other languages like Chichewa and Hebrew \citep{smith2017possible}.
+
+
+	\ea []{{\label{ch3-ex-hybrid-gender}
+		\gll Nov-yj vra\v{c}-ъ pri\v{s}l-a.\\
+			new-\textsc{m} doctor arrived-\textsc{f}\\}\jambox*{(Russian)}
+		\glt`A new (female) doctor arrived.' \citep[2]{messick2020}}
+	\z
+	\ea [?]{{\label{ch3-ex-hybrid-gender-adjectives}
+		\gll U menja o\v{c}en’ interesn-aja nov-yj vra\v{c}.\\
+			by me very interesting-\textsc{f} new-\textsc{m} doctor\\}\jambox*{(Russian)}
+		\glt `I have a very interesting new (female) doctor.' \citep[4]{smith2017possible}}
+	\z
+
+In order to account for this phenomenon, some authors have argued that nouns can have sets of different features (e.g., concord vs. index features) \citep{wechsler2000theory}, that feature sets have different loci within the DP \citep{landau2016dp} or that nouns can have both semantic and syntactic features \citep{smith2017syntax}.
+Regardless of the theoretical implementation, the general consensus is that nouns can have more than one feature set.
+In the normal case, both semantic and syntactic features overlap, but in some circumstances this is not the case, triggering hybrid agreement.
+
+The phenomenon has been shown to occur not only with gender features but also with number and person features.
+Regarding number features, in British English, for instance, sentence \eqref{ch3-ex-hybris-number} shows that demonstratives can get singular syntactic agreement, but the verb can trigger plural semantic agreement \citep{smith2017syntax}.
+Regarding person features, a number of studies have shown that verbal/pronominal agreement with what have been termed as \textit{imposters} can track the formal (syntactic) features or the notional (semantic) features of the subject \citep{akkus2017agreement,wood2014icelandic, dudley2014spanish,furuya2019cross}.
+For example, in Icelandic, \citet{wood2014icelandic} have argued that there are cases in which the verb can agree with the 3rd person formal features of the subject or with the notional first person subject, see \eqref{ch3-ex-icelandic}.
+Similarly, in Spanish the imposter \textit{abajo firmantes} `undersigned' can trigger first person agreement on the verb \citep{dudley2014spanish}.\footnote{It has been argued that that there are languages in which there is alternation between the two (e.g., Icelandic, Spanish), languages which only track formal features (e.g., Bengali), and languages which only track notional features of the imposter (e.g., Mandarin) \citep{akkus2017agreement}.}
+
+
+	\ea {\label{ch3-ex-hybris-number}This committee have decided on the issue.}\jambox*{(British English)}
+	\z
+	\ea {\label{ch3-ex-icelandic}
+		\gll Undirrita\dh ir [hafa/ ?h\"{o}fum] haldi\dh \textthorn essu fram. \\
+			undersigned.\textsc{m.pl} have.\textsc{3pl} have.\textsc{1pl} held this forth
+            \\
+            }\jambox*{(Icelandic)}
+		\glt`The undersigned(pl) have claimed this.'\\ \citep[92]{wood2014icelandic}
+	\z
+	\ea {
+		\gll Los abajo firmantes pensábamos en vender la casa.\\
+			 the under signed thought.\textsc{1pl} in sell the house\\}\jambox*{(Spanish)}
+		\glt`The undersigned were thinking about selling the house.'\\ \citep[49]{dudley2014spanish}
+	\z
+
+One could even argue that the distinction between semantic and syntactic features has an equivalent in the case system as well.
+There are clear constructions in which case features are semantically interpretable on the DP.
+Not only in cases of inherent case,\footnote{In the generative tradition, inherent case is used to refer to case that is dependent on semantic features and structural to the case that is dependent solely on structural configuration.} but also in contexts of case alternations such as partitive/accusative in Finnish, absolutive/dative in Warlpiri, etc., see \citet{kiparsky1998partitive} and \citet{butt2006dative}.\footnote{\citet{svenonius2001case} and \citet{pesetsky2004tense} have argued that nominative and accusative could be understood as uninterpretable Tense and Inner Aspect, respectively.
+Thus, although case is not interpretable on the DP itself, it would be interpretable somewhere else in the structure.
+For the present purposes, it is sufficient that case on the DP is sometimes semantically interpretable and sometimes semantically inert.}
+
+In conclusion, there seems to be a tendency for most features in the nominal domain to have both semantic and syntactic instantiations (across languages and within the same language), see (\ref{ch3-ex-gender}-\ref{ch3-ex-person}).
+
+\newpage
+	\begin{exe}
+	\ex \label{ch3-ex-gender} \textbf{Gender}:
+	\begin{multicols}{2}
+		\begin{adjustwidth}{-10mm}{}
+			\begin{xlist}
+				\ex   Syntactic agreement: $[uG:fem] $
+					\gll \textit{Na\v{s}a} \textit{bra\'{c}a}.\\
+						our.\textsc{F} brother\\
+					\trans \citep[254]{despic2017}\\
+					(\textbf{Serbian})
+				\columnbreak
+				
+				\ex  Semantic agreement: $[iG:fem] $ 
+					\gll Novyj vra\v{c}-ъ pri\v{s}l-a. \\
+						 new doctor arrived-\textsc{f}\\
+					\trans  \citep[2]{messick2020}\\
+				(\textbf{Russian})
+			\end{xlist}
+		\end{adjustwidth}
+	\end{multicols}
+	
+\end{exe}
+
+\begin{exe}
+	\ex\label{ch3-ex-Number} \textbf{Number}: 
+	\begin{multicols}{2}
+		
+		\begin{adjustwidth}{-10mm}{-15mm}
+			\begin{xlist}
+				\ex  Syntactic agreement: $[uN:pl] $\\
+				The glasses are.\textsc{pl} broken.\\
+				\citep[2]{hahm2010cross}\\
+				(\textbf{English})
+				\columnbreak
+				\ex  Semantic agreement: $[iN:pl] $ \\
+				The committee decide.\textsc{pl} who is hired.\\
+				\citep[824]{smith2017syntax}\\
+				(\textbf{English})
+			\end{xlist}
+		\end{adjustwidth}
+	\end{multicols}
+\end{exe}
+
+
+\begin{exe}
+	\ex \label{ch3-ex-case} \textbf{Case}:
+	\begin{multicols}{2}
+		\begin{adjustwidth}{-10mm}{}
+			\begin{xlist}
+				\ex   Syntactic case: $[uCase:gen] $\\
+					\gll Jonas ne-perskait\.{e} lai\v{s}k-o.  \\
+						 Jonas not-read letter.\textsc{gen}\\
+					\trans \citep[2]{sigurdhsson2023}\\
+					(\textbf{Lithuanian})
+				\columnbreak
+				
+				\ex  Semantic case: $[iCase:gen] $ \\
+					\gll Ja ne vižu dna.  \\
+						 I not see day.\textsc{gen}\\
+					\trans  \citep[14]{bailyn1997}\\ (\textbf{Russian})
+			\end{xlist}
+		\end{adjustwidth}
+	\end{multicols}
+\end{exe}
+
+\begin{exe}
+	\ex \label{ch3-ex-person}\textbf{Person:}
+	\begin{multicols}{2}
+		\begin{adjustwidth}{-10mm}{}
+			\begin{xlist}
+				\ex   Syntactic agreement: $[uPerson:3] $\\
+				\gll Un servidor compró...  \\
+				a servant(I) bought.\textsc{3sg}\\
+				\trans \citep[49]{dudley2014spanish}\\
+				(\textbf{Spanish})
+				
+				\columnbreak
+				
+				\ex  Semantic agreement: $[iPerson:1] $ \\
+					\gll Los abajo firmantes pensábamos. \\
+						the under signed(we) thought.\textsc{1pl}\\
+				\trans  \citep[49]{dudley2014spanish}\\
+				(\textbf{Spanish})
+			\end{xlist}
+		\end{adjustwidth}
+	\end{multicols}
+\end{exe}
+
+
+The present work explores the possibility that something similar might exist at the clausal level, in particular regarding mood features.
+That is, mood features may have both syntactic and semantic instantiations, as in \eqref{ch3-ex-mood}. 
+
+\begin{exe}
+	\ex\label{ch3-ex-mood} 
+	\begin{multicols}{2}
+		\begin{xlist}
+			\ex\label{ch3-ex-umood} Syntactic mood: [\textit{uMood}: sbjv]\\
+			
+			\columnbreak
+			
+			\ex \label{ch3-ex-imood} Semantic mood: [\textit{iMood}: sbjv]\\
+		\end{xlist}
+	\end{multicols}	
+\end{exe}
+
+
+
+The following chapter will discuss this proposal in more detail and will look at how the competition between grammars could explain both the contemporary mood pattern of Spanish and the diachronic changes that the system has undergone (see \chapref{ch1:introduction}).
+

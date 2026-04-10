@@ -1,0 +1,33 @@
+\chapter{Model fit of the verb \textit{say} (Hubbert curve) \label{appendix:hubbert_curve}}
+
+Following the same methodology as in Chapter \ref{ch6:the_first_person_effect}, the data of the verb \textit{say} was fitted in R using the nls function, but this time to the Hubbert curve.
+The Hubbert curve as well as the parameters obtained for it appear in equation \eqref{hubbert-appendixC} and \tabref{HubertSayValues}, respectively.
+The model fit has been plotted in \figref{HubbertCurveFit}. 
+
+\ea
+	\label{hubbert-appendixC}
+	$M(t) = \dfrac{e^{-\frac{t-k}{m}}}{(1+e^{-\frac{t-j}{r}})^2}$
+\z
+
+\begin{table}
+	\begin{tabular}{lrr }
+		\lsptoprule
+		Parameter & Model 1 (Construction FP) & Model 2 (Construction 0)\\
+		\midrule
+		k & 1506 $\pm$ 1126 & 1144 $\pm$ 246 \\
+		j & 1666 $\pm$ 820& 1335 $\pm$ 822\\
+		m & -361 $\pm$ 1532 & -178 $\pm$ 384\\
+		r & -158 $\pm$ 106& -237 $\pm$ 216\\
+		\lspbottomrule
+
+	\end{tabular}
+	\caption[Values of the best fitting Hubbert curve (the verb \textit{say})]{\label{HubertSayValues}Values of the best fitting Hubbert curve (the verb \textit{say})}
+\end{table}
+
+
+\begin{figure}
+	\includegraphics[width=\textwidth]{figures/Appendix-say-fit-hubbert.png}
+	\caption[Fitting the Hubbert curve to the verb \textit{say}]{\label{HubbertCurveFit}Fitting of the Hubbert curve to the data from the verb \textit{say}. }
+\end{figure}
+
+
